@@ -4,7 +4,7 @@ def calcular_total(itens, desconto_percentual=0, cupom=""):
         raise ValueError("O desconto precisa estar entre 0 e 100.")
 
     cupons = {
-        "vale10": 10,
+        "vale20": 20,
         "vale5": 5
     }
 

@@ -19,7 +19,7 @@ def test_desconto_invalido():
 
 def test_cupom_valido():
     itens = [(100.0, 1)]
-    assert calcular_total(itens, cupom="vale10") == 90.0
+    assert calcular_total(itens, cupom="vale20") == 80.0
 
 
 def test_cupom_vazio():
